@@ -1,0 +1,1 @@
+print("python_class_2")
